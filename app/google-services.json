@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938583715441",
+    "project_id": "budakattusante-c852a",
+    "storage_bucket": "budakattusante-c852a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938583715441:android:65b73295ae4f32e9ea35d0",
+        "android_client_info": {
+          "package_name": "com.budakattusante"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLE1g35G3InhvykZ_YsGiJIl8f7001X0o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
